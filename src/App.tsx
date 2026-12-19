@@ -549,11 +549,12 @@ export default function App() {
         {view === 'detail' && selectedCard && (
           <div>
             <button
+              type="button"
               onClick={() => setView('library')}
-              className="font-display text-xs tracking-widest mb-10 hover:opacity-70 transition-opacity flex items-center gap-2"
-              style={{ color: 'var(--muted-foreground)', letterSpacing: '0.2em' }}
+              className="mb-10 inline-flex min-h-11 cursor-pointer items-center gap-2 rounded-md bg-primary px-4 py-2 font-display text-sm font-bold tracking-widest text-primary-foreground shadow-[0_0_20px_rgba(201,168,76,0.25)] hover:bg-[#f0d080] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring motion-safe:transition-colors"
             >
-              ← BACK TO ARCANA
+              <span aria-hidden="true">←</span>
+              BACK TO ARCANA
             </button>
 
             <div className="grid gap-12" style={{ gridTemplateColumns: '220px 1fr' }}>
